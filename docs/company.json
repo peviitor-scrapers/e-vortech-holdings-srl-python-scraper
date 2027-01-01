@@ -1,0 +1,11 @@
+{
+  "id": "52284673",
+  "company": "E-VORTECH HOLDINGS S.R.L.",
+  "brand": "E-VORTECH",
+  "status": "activ",
+  "location": ["București"],
+  "website": ["https://www.e-vortech.com"],
+  "career": ["https://www.e-vortech.com/career"],
+  "scraperFile": "https://github.com/peviitor-scrapers/e-vortech-holdings-srl-python-scraper/actions/workflows/scrape.yml",
+  "ownJobUrlPrefix": "https://www.e-vortech.com/career#"
+}
