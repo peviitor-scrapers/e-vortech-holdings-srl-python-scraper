@@ -12,6 +12,6 @@
   "career": [
     "https://www.e-vortech.com/career"
   ],
-  "scraperFile": "https://github.com/peviitor-scrapers/e-vortech-holdings-srl-python-scraper/actions/workflows/scrape.yml",
+  "scraperFile": "https://github.com/peviitor-scrapers/e-vortech-holdings-srl-python-scraper",
   "ownJobUrlPrefix": "https://www.e-vortech.com/career#"
 }

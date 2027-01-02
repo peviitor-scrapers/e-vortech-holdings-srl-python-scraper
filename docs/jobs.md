@@ -7,14 +7,14 @@
 | CIF | 52284673 |
 | Brand | E-VORTECH |
 | Status | activ |
-| Location | București |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR NICOLAE CARAMFIL, NR.71-73, SC.INTRAREA A, B, ET.6 |
 | Website | [https://www.e-vortech.com](https://www.e-vortech.com) |
 | Careers | [https://www.e-vortech.com/career](https://www.e-vortech.com/career) |
-| Last Scraped | 2027-01-01 |
+| Last Scraped | 2027-01-02 |
 
 ## Current Job Listings (3)
 
-_Generated: 2027-01-01T10:26:21.085544+00:00_
+_Generated: 2027-01-02T13:15:38.465037+00:00_
 
 ### Dealer Live Casino
 
